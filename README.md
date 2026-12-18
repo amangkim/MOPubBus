@@ -33,9 +33,9 @@ Through **correlation analysis**, **Principal Component Analysis (PCA)**, and **
     - `Supplementary_MacauBus_Pub_AMG.pdf` — Supplementary document
     - `README.md` — Detailed 2025 documentation
   - `2026/` — 2026 Data Analysis
-    - `datasets/` — Raw datasets (CSV) ## Put the dataset
+    - `datasets/` — Raw datasets (CSV) <!-- Put the dataset -->
     - `sourcecodes/` — Python analysis scripts
-    - `Supplementary_MacauBus_Pub_AMG.pdf` — Supplementary document ##[Whitney] You need to make this file.
+    - `Supplementary_MacauBus_Pub_AMG.pdf` — Supplementary document <!--[Whitney] You need to make this file. -->
     - `README.md` — Detailed 2026 documentation
   - `Macau Bus Arrival Time Prediction System/` — Bus arrival time prediction (ML models)
     - `MLsystem/`
