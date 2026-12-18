@@ -53,7 +53,7 @@ Through **correlation analysis**, **Principal Component Analysis (PCA)**, and **
 |------|------------------|
 | **2024** | [MOPubBus/2024](https://github.com/amangkim/MOPubBus/tree/main/2024) |
 | **2025** | [MOPubBus/2025](https://github.com/amangkim/MOPubBus/tree/main/2025) |
-| **2026** | [MOPubBus/2025](https://github.com/amangkim/MOPubBus/tree/main/2026) |
+| **2026** | [MOPubBus/2026](https://github.com/amangkim/MOPubBus/tree/main/2026) |
 | **Prediction System** | [Macau Bus Arrival Time Prediction System](https://github.com/amangkim/MOPubBus/tree/main/Macau%20Bus%20Arrival%20Time%20Prediction%20System) |
 
 Each subdirectory contains:
